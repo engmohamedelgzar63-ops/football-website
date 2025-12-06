@@ -1,0 +1,239 @@
+/* GLOBAL */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: #0d0d0d;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: rgba(0,0,0,0.6);
+  box-shadow: 0 0 15px rgba(0,255,0,0.3);
+}
+
+.header nav a {
+  margin: 0 10px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.header nav a:hover {
+  color: #0f0;
+}
+
+#loginBtn {
+  padding: 10px 18px;
+  border: none;
+  background: #0f0;
+  color: #000;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+#loginBtn:hover {
+  background: #8cff8c;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #013a01, #000);
+  box-shadow: 0 0 20px rgba(0,255,0,0.3);
+}
+
+.hero h2 {
+  font-size: 40px;
+  color: #0f0;
+}
+
+.hero p {
+  font-size: 20px;
+  color: #ccc;
+}
+
+/* CARDS */
+.cards-section {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 40px 20px;
+}
+
+.card {
+  width: 250px;
+  background: #013a01;
+  padding: 20px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,255,0,0.4);
+  transition: 0.4s;
+  font-size: 18px;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 0 25px #00ff00;
+}
+
+/* IMAGES IN CARDS */
+.card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+/* EXTRA INFO */
+.extra-info p {
+  font-size: 14px;
+  color: #ccc;
+  margin: 5px 0;
+}
+
+/* CARD LINKS */
+.card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #0f0;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+/* GALLERY */
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 40px 20px;
+}
+
+.gallery img {
+  width: 300px;
+  border-radius: 12px;
+  transition: 0.4s;
+}
+
+.gallery img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 20px #0f0;
+}
+
+/* CONTACT */
+.contact {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  width: 350px;
+  margin: auto;
+  gap: 15px;
+}
+
+.contact input,
+.contact textarea {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+
+.contact button {
+  padding: 12px;
+  background: #0f0;
+  color: #000;
+  border: none;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.contact button:hover {
+  background: #8cff8c;
+}
+
+/* FOOTER */
+footer {
+  margin-top: 40px;
+  padding: 20px;
+  text-align: center;
+  background: rgba(0,0,0,0.6);
+  color: #0f0;
+}
+
+/* MODAL */
+.modal {
+  position: fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hidden {
+  display: none;
+}
+
+.modal-content {
+  background: #012a01;
+  padding: 20px;
+  width: 300px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 0 15px #0f0;
+}
+
+.modal-content input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
+}
+
+.modal-content span {
+  float: left;
+  font-size: 22px;
+  cursor: pointer;
+  color: #0f0;
+}
+
+/* CARD TEXT ONLY (للقسم الجديد) */
+#achievements .card {
+  width: 220px;
+  background: #014001;
+  padding: 15px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,255,0,0.4);
+  font-size: 16px;
+  transition: 0.4s;
+}
+
+#achievements .card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 0 25px #00ff00;
+}

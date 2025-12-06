@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>موقع كرة القدم</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <h1>عالم كرة القدم</h1>
+    <nav>
+      <a href="#players">اللاعبين</a>
+      <a href="#teams">الفرق</a>
+      <a href="#gallery">المعرض</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+    <button id="loginBtn">تسجيل / دخول</button>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h2>مرحبا بك في عالم كرة القدم</h2>
+    <p>استعرض اللاعبين المميزين والفرق الشهيرة هنا.</p>
+  </section>
+
+  <!-- PLAYERS -->
+  <section id="players" class="cards-section">
+    <div class="card">
+      <img src="ميسي.img.jpg" alt="ليونيل ميسي" />
+      <h3>ليونيل ميسي</h3>
+      <p>أفضل لاعب في العالم، معروف بسرعته ومهاراته.</p>
+      <div class="extra-info">
+        <p>النادي: باريس سان جيرمان</p>
+        <p>الجوائز: 7 كرات ذهبية</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="رونالدو.img.jpg" alt="كريستيانو رونالدو" />
+      <h3>كريستيانو رونالدو</h3>
+      <p>هداف مميز وقوة بدنية عالية.</p>
+      <div class="extra-info">
+        <p>النادي: مانشستر يونايتد</p>
+        <p>الجوائز: 5 كرات ذهبية</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="نيمار.img.jpg" alt="نيمار جونيور" />
+      <h3>نيمار جونيور</h3>
+      <p>مهارات فردية عالية وسرعة مذهلة.</p>
+      <div class="extra-info">
+        <p>النادي: باريس سان جيرمان</p>
+        <p>الجوائز: مشارك في كأس العالم</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAMS -->
+  <section id="teams" class="cards-section">
+    <div class="card">
+      <img src="برشلونه.img.jpg" alt="برشلونة" />
+      <h3>برشلونة</h3>
+      <p>واحد من أكبر أندية إسبانيا.</p>
+      <a href="#">المزيد عن الفريق</a>
+    </div>
+    <div class="card">
+      <img src="مدريد.img.jpg" alt="ريال مدريد" />
+      <h3>ريال مدريد</h3>
+      <p>تاريخ عريق مع ألقاب كثيرة.</p>
+      <a href="#">المزيد عن الفريق</a>
+    </div>
+    <div class="card">
+      <img src="الاهلي.img.jpg" alt="الأهلي" />
+      <h3>الأهلي</h3>
+      <p>نادي مصري مشهور ببطولاته القارية.</p>
+      <a href="#">المزيد عن الفريق</a>
+    </div>
+  </section>
+
+<!-- ACHIEVEMENTS / ARTICLES -->
+<section id="achievements" class="cards-section">
+  <div class="card">
+    <h3>إنجازات ميسي</h3>
+    <p>7 كرات ذهبية، هداف الدوري الإسباني، قائد المنتخب الأرجنتيني.</p>
+  </div>
+  <div class="card">
+    <h3>إنجازات رونالدو</h3>
+    <p>5 كرات ذهبية، هداف دوري الأبطال، قائد المنتخب البرتغالي.</p>
+  </div>
+  <div class="card">
+    <h3>إنجازات نيمار</h3>
+    <p>مشارك في كأس العالم، هداف الدوري الفرنسي، لاعب منتخب البرازيل.</p>
+  </div>
+  <div class="card">
+    <h3>الأهلي</h3>
+    <p>أكثر من 40 بطولة محلية وقارية، نادي مصري تاريخي.</p>
+  </div>
+  <div class="card">
+    <h3>محمد ضلاح</h3>
+    <p>لاعب مميز، إنجازات محلية ودولية، معروف بسرعته ومهاراته.</p>
+  </div>
+</section>
+
+
+  <!-- GALLERY -->
+  <section id="gallery" class="gallery">
+    <img src="معلول.img.jpg" alt=" علي معلول " />
+    <img src="عاشور.img.jpg" alt=" ايمام عاشور " />
+    <img src="تريكه.img.jpg" alt=" امير القلوب ابو تريكه " />
+    <img src="11.jpg" alt=" محمد الجزار " />
+    <img src="صلاح.img.jpg" alt="محمد ضلاح" />
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <form>
+      <input type="text" placeholder="اسمك" />
+      <input type="email" placeholder="بريدك" />
+      <textarea placeholder="رسالتك"></textarea>
+      <button type="submit">إرسال</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 جميع الحقوق محفوظة</p>
+  </footer>
+
+  <!-- LOGIN MODAL -->
+  <div id="loginModal" class="modal hidden">
+    <div class="modal-content">
+      <span id="closeModal">×</span>
+      <h3>تسجيل / دخول</h3>
+      <input type="text" placeholder="اسم المستخدم" />
+      <input type="password" placeholder="كلمة المرور" />
+      <button>دخول</button>
+    </div>
+  </div>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
